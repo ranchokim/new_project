@@ -1,0 +1,29 @@
+echo "##active_line5##"
+.nvm/
+echo "##active_line6##"
+.npm/
+echo "##active_line7##"
+.cache/
+echo "##active_line8##"
+.ollama/
+echo "##active_line9##"
+.openclaw/
+echo "##active_line10##"
+.sudo_as_admin_successful
+echo "##active_line11##"
+*~
+echo "##active_line12##"
+*.log
+echo "##active_line13##"
+*.jpg
+echo "##active_line14##"
+.git/
+echo "##active_line15##"
+
+echo "##active_line16##"
+# 프로젝트 관련 제외
+echo "##active_line17##"
+node_modules/
+echo "##active_line18##"
+.git/
+echo "##active_line19##"
